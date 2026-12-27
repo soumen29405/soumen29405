@@ -117,7 +117,7 @@ testing, offline demonstration and live integration validation.
 ## Connect
 
 -   GitHub: [soumen29405](https://github.com/soumen29405)
--   LinkedIn: Add your public LinkedIn profile URL here
+-   LinkedIn: www.linkedin.com/in/soumen29405
 
 ------------------------------------------------------------------------
 
